@@ -140,12 +140,18 @@
 
   .empty { margin-top: 30px; background: #fff; border-radius: 22px; padding: 40px; text-align: center; color: var(--muted); font-size: 17px; }
   .foot { margin-top: 26px; font-size: 14px; color: var(--soft); display: flex; justify-content: space-between; gap: 16px; flex-wrap: wrap; }
+  .top > .top-acoes { position: absolute; top: clamp(18px, 2.4vw, 28px); right: clamp(20px, 3vw, 36px); }
+  .btn-base { font-size: 14px; font-weight: 700; color: #fff; text-decoration: none; display: inline-block; background: transparent; border: 2px solid rgba(255,255,255,.4); border-radius: 999px; padding: 9px 18px; }
+  .btn-base:hover { background: #F2C14E; border-color: #F2C14E; color: #16233F; }
+  body.exporting .top-acoes { display: none; }
+  @media (max-width: 760px) { .top > .top-acoes { position: static; order: -1; width: 100%; } }
 </style>
 </head>
 <body>
 <div class="wrap">
 
   <header class="top">
+    <div class="top-acoes"><a class="btn-base" id="linkAgenda" href="https://leex22.github.io/training_agenda/">Agenda de treinamentos →</a></div>
     <div>
       <div class="eyebrow" id="eyebrow">Intervenção 2027</div>
       <h1 id="title">Intervenções 2027</h1>
