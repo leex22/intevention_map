@@ -140,7 +140,7 @@
 
   .empty { margin-top: 30px; background: #fff; border-radius: 22px; padding: 40px; text-align: center; color: var(--muted); font-size: 17px; }
   .foot { margin-top: 26px; font-size: 14px; color: var(--soft); display: flex; justify-content: space-between; gap: 16px; flex-wrap: wrap; }
-  .top > .top-acoes { position: absolute; top: clamp(18px, 2.4vw, 28px); right: clamp(20px, 3vw, 36px); }
+  .top > .top-acoes { position: absolute; z-index: 5; top: clamp(18px, 2.4vw, 28px); right: clamp(20px, 3vw, 36px); }
   .btn-base { font-size: 14px; font-weight: 700; color: #fff; text-decoration: none; display: inline-block; background: transparent; border: 2px solid rgba(255,255,255,.4); border-radius: 999px; padding: 9px 18px; }
   .btn-base:hover { background: #F2C14E; border-color: #F2C14E; color: #16233F; }
   body.exporting .top-acoes { display: none; }
@@ -276,7 +276,6 @@ const LINHAS = [
   ["Cresça com Inteligência", "Paraíba", "Danielle Vasconcelos", ["BR0512", "BR0562"]],
   ["Cresça com Inteligência", "Paraíba", "Fernanda Genesio", ["BR0572"]],
   ["Cresça com Inteligência", "Pernambuco", "Elias Silva", ["BR0543", "BR0575"]],
-  ["Cresça com Inteligência", "Pernambuco", "Roberta Monteiro", ["BR0125"]],
   ["Cresça com Inteligência", "Piauí", "Josiane Veras", ["BR0555", "BR0567", "BR0591"]],
 
   // Decola
@@ -304,7 +303,7 @@ const LINHAS = [
   ["Yes: Guia de Carreiras", "Paraíba", "Danielle Vasconcelos", ["BR0533"]],
   ["Yes: Guia de Carreiras", "Paraíba", "Fernanda Genesio", ["BR0570"]],
   ["Yes: Guia de Carreiras", "Pernambuco", "Elias Silva", ["BR0540"]],
-  ["Yes: Guia de Carreiras", "Pernambuco", "Roberta Monteiro", ["BR0407"]],
+  ["Yes: Guia de Carreiras", "Pernambuco", "Roberta Monteiro", ["BR0125", "BR0407"]],
   ["Yes: Guia de Carreiras", "Piauí", "Josiane Veras", ["BR0568", "BR0573"]],
 
   // A Jornada de um Germe
